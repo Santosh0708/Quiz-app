@@ -1,0 +1,67 @@
+.Container{
+   margin: 150px;
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+    border: 1px solid black;
+    border-radius: 20px;
+    background-color: rgba(0, 0, 0, 0.5);
+    gap: 20px;
+}
+h1{
+    text-align: center;
+    color: white;
+    font-size: 40px;
+}
+li{
+    list-style: none;
+    padding: 10px;
+    margin-top: 10px;
+    border: 1px solid black;
+    border-radius: 10px;
+    background-color: rgb(179, 179, 255);
+    cursor: pointer;
+}
+h2{
+    
+    color: white;
+}
+.Container button{
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(0, 255, 213);
+    cursor: pointer;
+}
+.Container button:hover{
+    background-color: rgb(0, 179, 179);
+}
+.Container li:hover{
+    background-color: rgb(102, 102, 255);
+    color: white;
+}
+.Container .index{
+    
+    color: white;
+    font-size: large;
+}
+.Container .correct{
+    background-color: rgb(0, 255, 64);
+}
+.Container .wrong{
+    background-color: rgb(255, 0, 0);
+}
+.Container h2{
+    text-align: center;
+}
+.Container h3{
+    text-align: left;
+    color: white;
+    font-size: 40px;
+    margin-bottom: 20px;
+    text-decoration: underline;
+    text-decoration-color: rgb(16, 16, 16);
+    text-underline-offset: 10px;
+    text-decoration-thickness: 5px;
+    text-decoration-style: solid;
+}
